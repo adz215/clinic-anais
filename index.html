@@ -1,0 +1,159 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Cycle | Saturday Repair Clinic</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">Campus Cycle</a>
+
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#book">Book a slot</a>
+      <a href="#estimate">Price estimate</a>
+    </nav>
+  </header>
+
+  <main id="home">
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR CAMPUS BIKE WORKSHOP</p>
+
+        <h1>Ride more. Worry less.</h1>
+
+        <p>
+          Keep your bicycle in top shape with our
+          friendly Saturday repair clinic.
+        </p>
+
+        <p>
+          <strong>Saturday, 15:00–17:00</strong><br>
+          Workshop B, Student Centre
+        </p>
+      </div>
+
+      <img
+        class="hero-image"
+        src="images/bicycle.png"
+        alt="A bicycle ready for a check-up at the campus repair clinic"
+      >
+    </section>
+
+    <section id="services" class="section">
+      <p class="eyebrow">SIMPLE AND TRANSPARENT</p>
+      <h2>Our prices</h2>
+
+      <div class="price-grid">
+        <article class="price-card">
+          <h3>Bicycle check</h3>
+          <p class="price">EUR 10</p>
+          <p>A basic check to keep your bicycle safe.</p>
+        </article>
+
+        <article class="price-card">
+          <h3>Small repair</h3>
+          <p class="price">EUR 5</p>
+          <p>For each small repair your bicycle needs.</p>
+        </article>
+
+        <article class="price-card">
+          <h3>Full service</h3>
+          <p class="price">EUR 45</p>
+          <p>A complete service for your bicycle.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="book" class="section booking-section">
+      <p class="eyebrow">PLAN YOUR VISIT</p>
+      <h2>Book a slot</h2>
+
+      <p>Choose a time that works for you.</p>
+
+      <form id="booking">
+        <div class="form-field">
+          <label for="name">Your name</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            required
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="slot">Time slot</label>
+          <select id="slot" name="slot" required>
+            <option>15:00</option>
+            <option>15:30</option>
+            <option>16:00</option>
+            <option>16:30</option>
+          </select>
+        </div>
+
+        <button type="submit">Book this slot</button>
+      </form>
+
+      <p id="message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="estimate" class="section estimate-section">
+      <p class="eyebrow">PLAN YOUR COSTS</p>
+      <h2>Price estimate</h2>
+
+      <p>
+        Choose a service and enter the number
+        of small repairs.
+      </p>
+
+      <div class="estimate-box">
+        <h3>Estimate your price</h3>
+
+        <div class="form-field">
+          <label for="service">Service</label>
+          <select id="service">
+            <option value="10">A check</option>
+            <option value="45">A full service</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="repairs">
+            Number of small repairs
+          </label>
+          <input
+            id="repairs"
+            type="number"
+            min="0"
+            step="1"
+            value="0"
+          >
+        </div>
+
+        <p class="total">
+          Your estimate:
+          <output id="total" for="service repairs" aria-live="polite">
+            EUR 10
+          </output>
+        </p>
+
+        <p id="estimate-message" role="status"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Campus Cycle · Personal code: BW-UP78</p>
+  </footer>
+
+</body>
+</html>
+
